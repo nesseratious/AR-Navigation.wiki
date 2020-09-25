@@ -1,5 +1,3 @@
-# How it works?
-
 1. When the user launches your app, they will be prompted to scan the QR code used to download the app. This is needed to immediately set their position in the virtual world. Using such QR code is the most convenient way to ensure the accuracy of the user position. Also, you can use any image which can fit on an A4 sheet instead of a QR code.
 
 2. Alternatively, the user can select their position from a predefined list. In the demo level, this list contains 5 most popular positions for the chosen target area. Buttons are embedded into a scroll box, so you can add as many predefined positions as you want. Also, the user can select their position using manual input. In this scenario, the user's position will be set to a vertex with an ID that they have entered. To make this process easy and convenient for the user, set vertices ID to some friendly name (for example "Canteen" or "Assembly Hall").
