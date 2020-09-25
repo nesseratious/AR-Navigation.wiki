@@ -1,4 +1,4 @@
-### This page describes how to set up environments for **AR Navigation** and **Dynamic AR Navigation ** systems.
+### This page describes how to set up environments for **AR Navigation** and **Dynamic AR Navigation** systems.
 
 ### **AR Navigation** system allows creating navigation apps using a desktop computer, so the environment should be mapped statically (known at complication time), no dynamic changes in the environment is allowed for this system. To set it up follow this steps:
 
@@ -30,4 +30,4 @@
 
 14. Replace the default QR code texture that comes with the project with your own. Put a vertex where your QR code is located in the real world and set its ID to "QRCode".
 
-### ** Dynamic AR Navigation** system allows creating navigation apps on a mobile device directly in the app itself, so there is no default environment set up. Unlike the AR Navigation, this system allows any changes in the environment even after it was complied and shipped to customers. 
+### **Dynamic AR Navigation** system allows creating navigation apps on a mobile device directly in the app itself, so there is no default environment set up. Unlike the AR Navigation, this system allows any changes in the environment even after it was complied and shipped to customers. 
