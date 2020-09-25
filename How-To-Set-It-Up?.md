@@ -1,3 +1,7 @@
+### This page describes how to set up environments for **AR Navigation** and **Dynamic AR Navigation ** systems.
+
+### **AR Navigation** system allows creating navigation apps using a desktop computer, so the environment should be mapped statically (known at complication time), no dynamic changes in the environment is allowed for this system. To set it up follow this steps:
+
 1. Place an ARWorldBase instance anywhere on the map, it will serve as an origin for the target area.
 
 2. In ARWorldBase properties enter rotation of thr target area relative to the world true north.
@@ -25,3 +29,5 @@
 13. In the Configuration class properties fill the InitialPositionPage and MainUIText arrays with your possible user's initial positions and available destinations for the main UI.
 
 14. Replace the default QR code texture that comes with the project with your own. Put a vertex where your QR code is located in the real world and set its ID to "QRCode".
+
+### ** Dynamic AR Navigation** system allows creating navigation apps on a mobile device directly in the app itself, so there is no default environment set up. Unlike the AR Navigation, this system allows any changes in the environment even after it was complied and shipped to customers. 
