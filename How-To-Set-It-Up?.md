@@ -30,4 +30,4 @@
 
 14. Replace the default QR code texture that comes with the project with your own. Put a vertex where your QR code is located in the real world and set its ID to "QRCode".
 
-### **Dynamic AR Navigation** system allows creating navigation apps on a mobile device directly in the app itself, so there is no default environment set up. Unlike the AR Navigation, this system allows any changes in the environment even after it was complied and shipped to customers. 
+### **Dynamic AR Navigation** system allows creating navigation apps on a mobile device directly in the app itself, so there is no default environment set up. Unlike the AR Navigation, this system allows any changes in the environment even after it was compiled and shipped to customers. 
